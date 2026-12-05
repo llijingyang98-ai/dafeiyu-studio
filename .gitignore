@@ -1,0 +1,10 @@
+__pycache__/
+.env*
+data/
+*.db*
+*.sqlite*
+*.log
+node_modules/
+output/
+dist/
+build/

@@ -1,0 +1,14 @@
+requests>=2.28
+beautifulsoup4>=4.11
+lxml>=4.9
+openpyxl>=3.1
+brotli>=1.1
+customtkinter>=5.2
+winotify>=1.1
+playwright>=1.40
+
+# 可选增强（pip install 后自动生效）：
+# trafilatura>=1.8   # 更强的正文抽取兜底
+# playwright>=1.40   # JS 渲染（另需 python -m playwright install chromium）
+
+Pillow>=10
